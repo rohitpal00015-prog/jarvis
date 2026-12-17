@@ -24,7 +24,7 @@
     "@kenkaiiii/gg-agent": "5.108.0",
     "@kenkaiiii/gg-ai": "5.108.0",
     "@kenkaiiii/gg-core": "5.108.0",
-    "@kenkaiiii/ggcoder": "5.108.0",
+    "@kenkaiiii/ggcoder": "8.1.6",
     "sarvamai": "^1.1.23",
     "zod": "4.6.7"
   },
