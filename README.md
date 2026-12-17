@@ -14,11 +14,9 @@
 <img alt="License" src="https://img.shields.io/badge/license-AGPL--3.0-0969da?style=flat-square">
 </p>
 
-<p>⭐ Star it · <a href="https://www.skool.com/erictech">Join the community →</a></p>
+<p>⭐ Star it on GitHub · Customized by <strong>Rohit Pal</strong></p>
 
-<p>🎤 DevFest Vancouver 2026 talk: <a href="slides/Gemini%20Live%20Agents.pdf"><strong>Gemini Live Agents slides (PDF)</strong></a> · <a href="slides/">deck folder</a></p>
-
-<p><a href="#install">Install</a> · <a href="#how-it-works">How it works</a> · <a href="#second-brain">Second brain</a> · <a href="#models">Models</a> · <a href="#safety">Safety</a></p>
+<p><a href="#install">Install</a> · <a href="#how-it-works">How it works</a> · <a href="#second-brain">Second brain</a> · <a href="#models">Models</a> · <a href="#voice">Sarvam AI Voice</a> · <a href="#safety">Safety</a></p>
 
 </div>
 
@@ -27,19 +25,19 @@
 macOS and Linux:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/EricTechPro/jarvis/main/get.sh | bash
+curl -fsSL https://raw.githubusercontent.com/rohitpal00015-prog/jarvis/main/get.sh | bash
 ```
 
 Windows (PowerShell):
 
 ```powershell
-curl.exe -fsSL https://raw.githubusercontent.com/EricTechPro/jarvis/main/get.ps1 | powershell -NoProfile -ExecutionPolicy Bypass -Command -
+curl.exe -fsSL https://raw.githubusercontent.com/rohitpal00015-prog/jarvis/main/get.ps1 | powershell -NoProfile -ExecutionPolicy Bypass -Command -
 ```
 
 Build from source instead:
 
 ```bash
-git clone https://github.com/EricTechPro/jarvis.git
+git clone https://github.com/rohitpal00015-prog/jarvis.git
 cd jarvis/showcase/tauri
 (cd sidecar && npm ci && npm test)
 ./build.sh
@@ -111,6 +109,12 @@ show       ⌃ + ⌥ + S    Ctrl + Shift + S
 - Free Gemini key: [AI Studio](https://aistudio.google.com/apikey)
 - Local models need vision, tool calls, **32k+ context**
 
+## Voice
+
+Jarvis supports spoken replies via **Sarvam AI** (`bulbul:v4-flash` / `bulbul:v3` for Hindi, Hinglish, and 11 Indian languages), **Gemini**, **Fish Audio**, or local **VoiceStudio**.
+
+- Set `SARVAM_API_KEY` in `.env` (gitignored) or save it inside **Open Panel -> Speaking -> Sarvam AI** (stored encrypted in `~/Jarvis/Data/secrets.json` on Windows).
+
 ## Safety
 
 Risky things start off. Defaults:
@@ -135,12 +139,11 @@ Risky things start off. Defaults:
 
 ## Credits
 
-- Based on [Roamies](https://github.com/KenKaiii/Roamies) by Ken Kai
-- Agent: Ken Kai's [gg-framework](https://github.com/KenKaiii/gg-framework)
-- Modified by Eric Tech, 2026-11-22: renamed, second brain, updater off
-- License: [AGPL-3.0](LICENSE). Share source if you ship changes
+- Customized & maintained by **Rohit Pal** ([rohitpal00015-prog/jarvis](https://github.com/rohitpal00015-prog/jarvis)): Sarvam AI Hindi/Hinglish streaming TTS (`bulbul:v4-flash` / `bulbul:v3`), Gemini configuration, and personal desktop setup
+- Upstream open-source base (AGPL-3.0): [EricTechPro/jarvis](https://github.com/EricTechPro/jarvis), [Roamies](https://github.com/KenKaiii/Roamies) by Ken Kai, and [gg-framework](https://github.com/KenKaiii/gg-framework)
+- License: [AGPL-3.0](LICENSE) — full source available per license terms
 - Other licenses: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 
-<sub>Art by Ken Kai. Not affiliated with Marvel, Disney or Valve. [Takedown request](https://github.com/EricTechPro/jarvis/issues)</sub>
+<sub>Not affiliated with Marvel, Disney or Valve. [Report an issue](https://github.com/rohitpal00015-prog/jarvis/issues)</sub>
 
-<p align="center"><sub>Made by Eric Tech</sub></p>
+<p align="center"><sub>Jarvis · Customized by Rohit Pal</sub></p>

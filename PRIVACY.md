@@ -2,7 +2,7 @@
 
 Effective date: 10 November 2026
 
-Jarvis is an open-source desktop app, a modified version of Roamies by Ken Kai. This page says, in plain words, what
+Jarvis is Rohit Pal's customized open-source desktop AI companion (AGPL-3.0 fork with Sarvam AI TTS support, built on upstream open-source Jarvis/Roamies). This page says, in plain words, what
 data Jarvis handles and where it goes.
 
 ## The short version
@@ -21,7 +21,7 @@ key) receives:
   and the facts and commitments Jarvis has saved in memory
 - screenshots or window text, when Jarvis looks at your screen to answer
 
-**Fish Audio** or **Google** (Gemini), whichever you pick as the voice, receives the text of each reply to speak it, only if spoken replies are on. It uses your own key for that service (for Gemini, the Gemini key you added for the AI is used unless you save a separate one for the voice).
+**Fish Audio**, **Google** (Gemini), or **Sarvam AI**, whichever you pick as the voice, receives the text of each reply to speak it, only if spoken replies are on. It uses your own key for that service (for Gemini, the Gemini key you added for the AI is used unless you save a separate one for the voice; Sarvam AI uses your saved key or `SARVAM_API_KEY` from `.env`).
 
 **GitHub** is used to download a skill when you ask Jarvis to install one
 (the link you gave, or the page it found for it).
@@ -117,4 +117,4 @@ Changes to this notice are made in this file on GitHub, so its history shows wha
 
 ## Questions
 
-[Open an issue](https://github.com/EricTechPro/jarvis/issues).
+[Open an issue](https://github.com/rohitpal00015-prog/jarvis/issues).

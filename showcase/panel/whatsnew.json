@@ -4,7 +4,7 @@
       "version": "0.2.12",
       "date": "2026-11-27",
       "items": [
-        { "kind": "new", "title": "Talk slides in the repo", "text": "The DevFest Gemini Live Agents deck, as PDF and HTML, is in the repo's slides folder." },
+        { "kind": "new", "title": "Sarvam AI voice", "text": "Spoken replies now support Sarvam AI for Hindi, Hinglish, and Indian languages." },
         { "kind": "improved", "title": "Steadier Linux checks", "text": "The Linux build check waits longer for Jarvis to appear on slow machines." }
       ]
     },

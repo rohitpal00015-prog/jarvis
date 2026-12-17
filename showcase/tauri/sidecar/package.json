@@ -1,11 +1,11 @@
 {
   "name": "jarvis-sidekick",
-  "description": "The Jarvis agent: a Node sidecar for the Jarvis desktop app (based on Roamies)",
+  "description": "The Jarvis agent: a Node sidecar for Rohit Pal's Jarvis desktop app with Sarvam AI TTS",
   "private": true,
   "license": "AGPL-3.0-only",
   "repository": {
     "type": "git",
-    "url": "https://github.com/EricTechPro/jarvis.git",
+    "url": "https://github.com/rohitpal00015-prog/jarvis.git",
     "directory": "showcase/tauri/sidecar"
   },
   "type": "module",
